@@ -1,0 +1,21 @@
+h2 {
+    font-family: "fino-sans", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    color: #4E8098;
+}
+
+body {
+    background-color: #cecf8d;
+}
+.addTaskBtn {
+    background-color: #539DAE;
+    color: #F2CEE6;
+}
+.addTaskBtn:hover {
+    background-color: #4E8098;
+    color: #F2CEE6;
+}
+.check {
+    background-color: #949B59;
+}

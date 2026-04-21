@@ -32,7 +32,7 @@ task.forEach((task, index) => {
     );
 
 //set innerHTML of of the list with a task and remove button
-li.innerHTML = `${task} <button class="btn btn-success btn-sm" onclick="removeTask(${index})">✔</button>`;
+li.innerHTML = `${task} <button class="btn btn-sm check" onclick="removeTask(${index})">✔</button>`;
 //append the list item to te task list in the HTML
 taskList.appendChild(li);
 
