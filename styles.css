@@ -6,7 +6,7 @@ h2 {
 }
 
 body {
-    background-color: #cecf8d;
+    background-color: #eff0b4;
 }
 .addTaskBtn {
     background-color: #539DAE;
@@ -18,4 +18,19 @@ body {
 }
 .check {
     background-color: #949B59;
+    margin: 10px 0px 10px 0px !important;
+}
+.check:hover {
+    background-color: #a6ad67;
+    margin: 10px 0px 10px 0px !important;
+}
+.clearTasksBtn {
+    background-color: #91ADC2;
+    color: #F2CEE6;
+    margin: 10px 0px 10px 0px !important;
+}
+.clearTasksBtn:hover {
+    background-color: #7A8B99;
+    color: #F2CEE6;
+    margin: 10px 0px 10px 0px !important;
 }
