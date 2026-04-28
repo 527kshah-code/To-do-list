@@ -13,6 +13,15 @@ document.getElementById('addTaskBtn').addEventListener('click', function () {
     displayTasks();
     }
 });
+//add an eventlistener to the input field to listen for the "Enter" key press
+
+document.getElementById('taskInput').addEventListener('keypress', function (e) {
+    if (e.key === 'Enter') {
+        document.getElementById('addTaskBtn').click();
+    }
+});
+
+
 
 function displayTasks() {
 // select taskList int the HTML
@@ -35,10 +44,14 @@ task.forEach((task, index) => {
 li.innerHTML = `${task} <button class="btn btn-sm check" onclick="removeTask(${index})">✔</button>`;
 //append the list item to te task list in the HTML
 taskList.appendChild(li);
+});
 
-})
-
+//add a function that updates the task list display when a task is added or removed
+document.getElementById('taskCounter').textContent = `Total tasks: ${task.length} | Completed tasks: ${0}`;
 }
+
+
+
 
 function removeTask(index) {
     task.splice(index,1);
