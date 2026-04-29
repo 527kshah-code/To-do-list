@@ -6,7 +6,11 @@ h2 {
 }
 
 body {
-    background-color: #eff0b4;
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(to bottom, #eff0b4, #ccff7a);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 .addTaskBtn {
     background-color: #539DAE;
@@ -33,4 +37,10 @@ body {
     background-color: #7A8B99;
     color: #F2CEE6;
     margin: 10px 0px 10px 0px !important;
+}
+p {
+    font-family: "fredericka-the-greatest", serif;
+    font-weight: 400;
+    font-style: normal;
+    color:darkslategrey
 }
