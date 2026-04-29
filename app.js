@@ -47,7 +47,7 @@ taskList.appendChild(li);
 });
 
 //add a function that updates the task list display when a task is added or removed
-document.getElementById('taskCounter').textContent = `Total tasks: ${task.length} | Completed tasks: ${0}`;
+document.getElementById('taskCounter').textContent = `Total tasks: ${task.length}`;
 }
 
 
